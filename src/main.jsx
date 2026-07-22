@@ -119,7 +119,7 @@ function App() {
           <p className="eyebrow"><Sparkles size={16}/> For operators who already sell direct sponsorships</p>
           <h1>Turn “email us for availability” into a sponsor booking page.</h1>
           <p className="sub">Give sponsors one link to pick an open issue, see rates/specs/deadlines, submit campaign details, and wait for your approval — without replacing your media kit, ad network, or sales process.</p>
-          <div className="heroActions"><a href="mailto:ragnarhermesbjornson@gmail.com?subject=Claim%20SponsorSlot%20Founding%20Operator%20Setup&body=I%20want%20the%20%2449%20SponsorSlot%20Founding%20Operator%20Setup.%20Please%20send%20checkout%20and%20setup%20instructions.">Claim $49 founding setup</a><a className="ghost" href="#dashboard">See booking demo</a></div>
+          <div className="heroActions"><a href="setup.html">Claim $49 founding setup</a><a className="ghost" href="#dashboard">View dashboard</a></div>
         </div>
         <div className="heroCard">
           <div className="label">Live inventory</div>
